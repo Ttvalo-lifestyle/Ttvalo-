@@ -1,18 +1,132 @@
 <!doctype html>
 <html lang="en-ZA">
-  <head>
-    <!-- figma:head-start -->
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="Explore the TTValo Lifestyle drinks menu, bar specials, and venue in Lulekani, Phalaborwa." />
-    <meta name="theme-color" content="#0c0b09" />
-    <title>Drinks Menu | TTValo Lifestyle</title>
-    <!-- figma:head-end -->
-  </head>
-  <body>
-    <!-- figma:body-start -->
-    <div id="root"></div>
-    <script type="module" src="/src/main.tsx"></script>
-    <!-- figma:body-end -->
-  </body>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Explore the TTValo Lifestyle drinks menu, bar specials, and venue in Lulekani, Phalaborwa." />
+  <meta name="theme-color" content="#0c0b09" />
+  <title>Drinks Menu | TTValo Lifestyle</title>
+  <link rel="icon" href="crest.webp" type="image/webp" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,600;1,6..96,500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<div id="top" class="min-h-screen bg-ink text-ivory">
+  <a href="#menu" class="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-50 focus:bg-ink focus:p-3">Skip to drinks menu</a>
+
+  <header class="relative z-10 border-b border-line bg-[#0e0c0b]">
+    <div class="mx-auto flex h-[74px] max-w-[1320px] items-center justify-between gap-3 px-5 sm:px-9 lg:px-14">
+      <a href="#top" class="inline-flex min-h-11 w-fit items-center gap-2.5" aria-label="TTValo Lifestyle, back to top">
+        <img src="crest.webp" alt="" class="object-contain h-11 w-10 sm:h-13 sm:w-12" data-hide-on-error />
+        <span aria-hidden="true" class="leading-none">
+          <span class="block font-extrabold tracking-[0.12em] text-[23px] sm:text-[26px]">TTVALO</span>
+          <span class="mt-1 block font-semibold tracking-[0.22em] text-gold text-sm">LIFESTYLE</span>
+        </span>
+      </a>
+      <nav aria-label="Main navigation" class="hidden items-center gap-9 text-sm font-semibold md:flex">
+        <a href="#menu" data-select="All drinks" class="inline-flex min-h-11 items-center text-gold">Drinks menu</a>
+        <a href="#menu" data-select="Specials" class="inline-flex min-h-11 items-center text-muted hover:text-ivory">Specials</a>
+        <a href="#venue" class="inline-flex min-h-11 items-center text-muted hover:text-ivory">The venue</a>
+      </nav>
+      <a data-maps href="#" class="inline-flex min-h-11 items-center gap-2 border border-[#56432d] px-3 text-sm font-semibold text-gold transition-colors hover:bg-[#2e2116] sm:px-4"><span data-icon="pin" data-class="size-4"></span> Directions <span data-icon="external" data-class="hidden size-3.5 sm:block"></span></a>
+    </div>
+  </header>
+
+  <main>
+    <section aria-labelledby="page-title" class="relative isolate overflow-hidden border-b border-line bg-[#100d0a]">
+      <div aria-hidden="true" class="absolute inset-0 bg-[radial-gradient(ellipse_at_80%_70%,#46301d_0%,transparent_62%)]"></div>
+      <img src="hero.webp" alt="" class="absolute right-0 bottom-0 h-[76%] w-full object-cover object-right sm:h-full sm:w-[72%] lg:w-[67%]" data-hide-on-error />
+      <video id="hero-video" aria-hidden="true" tabindex="-1" muted loop playsinline preload="metadata" src="venue.mp4" class="pointer-events-none absolute inset-y-0 right-0 size-full object-cover object-[center_50%] sm:w-[72%] lg:w-[67%] opacity-0 transition-opacity"></video>
+      <div aria-hidden="true" class="absolute inset-0 bg-[linear-gradient(180deg,#100d0af2_0%,#100d0ac7_60%,#100d0aee_100%)] sm:bg-[linear-gradient(90deg,#100d0a_20%,#100d0af5_33%,#100d0ada_46%,#100d0a58_72%,#100d0a32_100%)]"></div>
+      <div aria-hidden="true" class="pointer-events-none absolute inset-x-4 inset-y-4 border border-[#d3a969]/24 sm:inset-x-6">
+        <span class="absolute -top-px -left-px size-4 border-t border-l border-gold/80"></span>
+        <span class="absolute -right-px -bottom-px size-4 border-r border-b border-gold/80"></span>
+      </div>
+      <div class="relative mx-auto flex min-h-[432px] max-w-[1320px] flex-col justify-center px-9 pt-11 pb-24 sm:min-h-[478px] sm:px-14 sm:py-12 lg:px-20">
+        <div aria-label="TTValo Lifestyle" class="mb-6 flex w-fit items-center gap-3 border-b border-gold/40 pb-3 sm:gap-4">
+          <img src="crest.webp" alt="" class="h-15 w-13 object-contain drop-shadow-[0_0_12px_#ddb47a45] sm:h-20 sm:w-17" data-hide-on-error />
+          <p aria-hidden="true" class="leading-none"><span class="block text-[clamp(1.8rem,4.5vw,3rem)] font-extrabold tracking-[0.12em]">TTVALO</span><span class="mt-1.5 block text-sm font-bold tracking-[0.32em] text-gold sm:text-base">LIFESTYLE</span></p>
+        </div>
+        <h1 id="page-title" class="font-display text-[clamp(3.65rem,8vw,6.75rem)] leading-[0.87] font-semibold tracking-[-0.055em]">Drinks <span class="mt-1 block font-medium text-gold italic">Menu</span></h1>
+        <p class="mt-6 text-base font-medium text-[#e6dcd0] sm:text-lg">Good times. Great company.</p>
+        <div class="mt-6 flex flex-wrap items-center gap-2 sm:gap-5">
+          <a href="#menu" data-select="All drinks" class="inline-flex min-h-12 items-center gap-3 bg-gold px-4 text-sm font-bold text-[#171009] transition-colors hover:bg-[#f2d3a4] sm:px-5">Explore the menu <span data-icon="down" data-class="size-4"></span></a>
+          <a href="#menu" data-select="Specials" class="inline-flex min-h-12 items-center gap-2 bg-ink/80 px-2 text-sm font-semibold text-gold hover:text-ivory sm:bg-transparent">View specials <span data-icon="external" data-class="size-3.5"></span></a>
+        </div>
+      </div>
+      <button id="video-toggle" type="button" hidden class="absolute right-7 bottom-7 z-20 inline-flex min-h-11 cursor-pointer items-center gap-2 border border-gold/50 bg-ink px-3 text-sm font-semibold text-gold hover:border-gold hover:text-ivory sm:right-10 sm:bottom-8 lg:right-20"></button>
+    </section>
+
+    <section id="menu" tabindex="-1" aria-label="Drinks menu" class="scroll-mt-3">
+      <div class="border-b border-line bg-[#100e0c]">
+        <div id="filters" class="mx-auto flex max-w-[1320px] flex-wrap items-center gap-2 px-5 py-3 sm:gap-2.5 sm:px-9 sm:py-4 lg:px-14" role="group" aria-label="Filter drinks by category"></div>
+      </div>
+      <div class="mx-auto max-w-[1320px] px-5 pt-8 pb-14 sm:px-9 sm:pt-10 lg:px-14">
+        <div class="mb-5 flex flex-wrap items-end justify-between gap-x-5 gap-y-2 sm:mb-6">
+          <div>
+            <p class="mb-2 flex items-center gap-2 text-sm font-semibold tracking-[0.15em] text-gold uppercase"><span data-icon="spark" data-class="size-3.5"></span> <span id="eyebrow">From the bar</span></p>
+            <h2 id="menu-title" class="font-display text-[clamp(2.4rem,6vw,4rem)] leading-[1.02] font-semibold tracking-[-0.045em]">The drinks list</h2>
+          </div>
+          <p id="count" role="status" class="pb-1 text-sm text-muted"></p>
+        </div>
+        <p id="special-note" hidden class="mb-5 border-l-2 border-gold bg-[#1d1711] px-4 py-3 text-sm text-ivory">Special prices apply from 7 to 9 pm only when the promotion is running. Please confirm availability at the bar.</p>
+        <div id="grid" class="grid grid-cols-2 gap-3 sm:grid-cols-3 sm:gap-4 lg:grid-cols-4"></div>
+        <aside class="mt-8 flex items-start gap-3 border border-line bg-[#15110e] p-4 sm:p-5" aria-label="Venue policy">
+          <span data-icon="bottle" data-class="mt-0.5 size-5 shrink-0 text-gold"></span>
+          <div><h3 class="text-sm font-bold text-gold">A friendly reminder</h3><p class="mt-1 text-sm leading-relaxed text-muted">Please don’t bring alcohol from outside. Drinks are available for purchase inside TTValo Lifestyle.</p></div>
+        </aside>
+      </div>
+    </section>
+
+    <section id="venue" aria-labelledby="venue-title" class="border-y border-line bg-[#13100d]">
+      <div class="mx-auto max-w-[1320px] px-5 py-10 sm:px-9 sm:py-13 lg:px-14">
+        <div class="grid items-start gap-8 md:grid-cols-[1fr_1.3fr]">
+          <div class="self-center">
+            <p class="mb-2 text-sm font-semibold tracking-[0.15em] text-gold uppercase">Find us</p>
+            <h2 id="venue-title" class="font-display text-5xl leading-none font-semibold tracking-tight">TTValo Lifestyle</h2>
+            <p class="mt-4 text-base text-ivory">Not just a party. It’s lifestyle.</p>
+            <address class="mt-3 text-sm leading-6 text-muted not-italic">Old Lapa, opposite Lulekani Spar<br />348 Akanani Street, Lulekani<br />Phalaborwa, South Africa, 1392</address>
+            <div class="mt-4 flex flex-wrap items-center gap-x-5">
+              <a data-maps href="#" class="inline-flex min-h-11 items-center gap-2 text-sm font-bold text-gold hover:underline">Get directions <span data-icon="external" data-class="size-4"></span></a>
+              <a href="mailto:ttvalo89@gmail.com" class="inline-flex min-h-11 items-center text-sm font-semibold text-ivory hover:underline">Email the venue</a>
+            </div>
+          </div>
+          <div class="grid grid-cols-2 gap-2.5 sm:gap-4">
+            <figure class="relative grid aspect-[3/4] place-items-center overflow-hidden border border-line bg-ink">
+              <span aria-hidden="true" class="p-2 text-center text-sm text-muted">TTValo Lifestyle entrance</span>
+              <img src="entrance.webp" alt="TTValo Lifestyle entrance" loading="lazy" class="absolute inset-0 size-full object-cover object-[center_67%]" data-hide-on-error />
+            </figure>
+            <figure class="relative grid aspect-[3/4] place-items-center overflow-hidden border border-line bg-ink">
+              <span aria-hidden="true" class="p-2 text-center text-sm text-muted">The bar inside TTValo Lifestyle</span>
+              <img src="bar.webp" alt="The bar inside TTValo Lifestyle" loading="lazy" class="absolute inset-0 size-full object-cover object-[center_67%]" data-hide-on-error />
+            </figure>
+          </div>
+        </div>
+        <div class="mt-6 border border-line bg-ink">
+          <div class="flex flex-wrap items-center justify-between gap-x-4 px-4 py-2 sm:px-5">
+            <h3 class="inline-flex items-center gap-2 py-2 text-base font-semibold text-ivory"><span data-icon="pin" data-class="size-5 text-gold"></span> TTValo on Google Maps</h3>
+            <a data-maps href="#" target="_blank" rel="noreferrer" class="inline-flex min-h-11 items-center gap-2 text-sm font-semibold text-gold hover:underline">Open in Google Maps <span data-icon="external" data-class="size-4"></span></a>
+          </div>
+          <iframe id="map" title="Google Map of TTValo Lifestyle in Lulekani, Phalaborwa" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" class="block h-70 w-full border-t border-line bg-[#211b15] sm:h-82" allowfullscreen></iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="mx-auto flex max-w-[1320px] flex-wrap items-center justify-between gap-x-5 gap-y-3 px-5 py-6 sm:px-9 lg:px-14">
+    <a href="#top" class="inline-flex min-h-11 w-fit items-center gap-2.5" aria-label="TTValo Lifestyle, back to top">
+      <img src="crest.webp" alt="" class="object-contain h-9 w-8" data-hide-on-error />
+      <span aria-hidden="true" class="leading-none">
+        <span class="block font-extrabold tracking-[0.12em] text-[20px]">TTVALO</span>
+        <span class="mt-1 block font-semibold tracking-[0.22em] text-gold text-xs">LIFESTYLE</span>
+      </span>
+    </a>
+    <p class="text-sm text-muted">Please drink responsibly.</p>
+    <a href="#top" class="inline-flex min-h-11 items-center gap-2 text-sm font-semibold text-gold hover:underline">Back to top <span data-icon="up" data-class="size-4"></span></a>
+  </footer>
+</div>
+<script src="script.js"></script>
+</body>
 </html>
